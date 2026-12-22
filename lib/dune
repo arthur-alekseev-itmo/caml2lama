@@ -1,0 +1,3 @@
+(library
+ (name caml2lama)
+ (libraries compiler-libs.common unix))

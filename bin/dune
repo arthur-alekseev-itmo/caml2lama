@@ -1,0 +1,4 @@
+(executable
+ (public_name caml2lama)
+ (name main)
+ (libraries caml2lama cmdliner))
